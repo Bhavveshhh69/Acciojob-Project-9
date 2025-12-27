@@ -1,0 +1,196 @@
+/* =======================
+   RESET & GLOBAL
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =======================
+   PAGE LAYOUT
+======================= */
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =======================
+   SIDEBAR
+======================= */
+.sidebar {
+  width: 320px;
+  background-color: #0c0e10;
+  padding: 24px;
+}
+
+.logo {
+  width: 200px;
+  display: block;
+  margin: 0 auto 16px;
+}
+
+.rest-name {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.rest-description {
+  text-align: center;
+  color: red;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.sidebar h3 {
+  margin-top: 24px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.sidebar ol {
+  margin-left: 18px;
+}
+
+.sidebar li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* =======================
+   MAIN CONTENT
+======================= */
+.main {
+  flex: 1;
+  padding: 24px;
+}
+
+/* =======================
+   HEADER
+======================= */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.search-input {
+  flex: 1;
+  height: 44px;
+  border-radius: 6px;
+  border: none;
+  padding: 0 14px;
+  background-color: #272a30;
+  color: #fff;
+}
+
+.search-input::placeholder {
+  color: #aaa;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.auth-btn {
+  height: 44px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: red;
+  color: #fff;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+/* =======================
+   BANNER
+======================= */
+.banner img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+/* =======================
+   MENU SECTION
+======================= */
+.menu-section h2 {
+  margin-bottom: 16px;
+}
+
+/* =======================
+   MENU GRID
+======================= */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* =======================
+   FOOD CARD
+======================= */
+.food-card {
+  background-color: #191d20;
+  padding: 14px;
+  border-radius: 14px;
+}
+
+.food-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.food-card h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.food-card p {
+  margin-top: 4px;
+  color: #bbb;
+}
+
+/* =======================
+   PLACE ORDER BUTTON
+======================= */
+.place-order-btn {
+  margin-top: 30px;
+  padding: 14px 28px;
+  background-color: red;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* =======================
+   RESPONSIVE (OPTIONAL)
+======================= */
+@media (max-width: 900px) {
+  .sidebar {
+    display: none;
+  }
+
+  .page {
+    flex-direction: column;
+  }
+}
